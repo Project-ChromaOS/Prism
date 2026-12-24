@@ -1,0 +1,26 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * PRISM Phase 0 Hexagon V79 FastRPC & HVX optical-flow / DMA-BUF probe IDL
+ */
+#include "AEEStdDef.idl"
+#include "remote.idl"
+
+interface prism_probe : remote_handle64 {
+    long ping(in long val, rout long out_val);
+    long set_perf(in long turbo);
+    long hvx_sad_of(
+        in sequence<octet> prev_y,
+        in sequence<octet> curr_y,
+        in long width,
+        in long height,
+        in long search_r,
+        rout sequence<short> out_mv,
+        rout long dsp_us
+    );
+    long memcpy_bench(
+        in sequence<octet> src,
+        rout sequence<octet> dst,
+        in long iters,
+        rout long dsp_us
+    );
+};

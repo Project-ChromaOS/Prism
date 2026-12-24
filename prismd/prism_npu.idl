@@ -1,0 +1,34 @@
+/*
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ * PRISM NPU (Hexagon V79 HVX) FastRPC interface
+ */
+#include "AEEStdDef.idl"
+#include "remote.idl"
+
+interface prism_npu : remote_handle64 {
+    long ping(in long val, rout long out_val);
+    long flow_hvx(
+        in sequence<octet> prev_y,
+        in sequence<octet> curr_y,
+        in long width,
+        in long height,
+        in long search_r,
+        rout sequence<short> out_mv_q4,
+        rout sequence<octet> out_conf,
+        rout long dsp_us
+    );
+    long enhance_hvx(
+        in sequence<octet> curr_y,
+        in long width,
+        in long height,
+        rout sequence<octet> out_enh_rgba,
+        rout long dsp_us
+    );
+    long nn_enh_hvx(
+        in sequence<octet> curr_y,
+        in long width,
+        in long height,
+        rout sequence<octet> out_enh_rgba,
+        rout long dsp_us
+    );
+};

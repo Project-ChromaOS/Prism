@@ -1,0 +1,17 @@
+build/
+*.o
+*.so
+*.bin
+*.pt
+*.tgz
+*.log
+*.png
+prismd/prismd
+prismd/test_client
+prismd/prism_npu.h
+prismd/prism_npu_stub.c
+prismd/prism_npu_skel.c
+npu_probe/prism_probe.h
+npu_probe/prism_probe_stub.c
+npu_probe/prism_probe_skel.c
+npu_probe/prism_probe_host

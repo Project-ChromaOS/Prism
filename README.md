@@ -1,0 +1,24 @@
+# Project ChromaOS — PRISM
+
+GPU + NPU hybrid temporal super-resolution, multi-frame generation, and neural global-illumination enhancement stack for Qualcomm Adreno 830 & Hexagon V79 CDSP (SM8750) on native ARM64 Linux.
+
+- **Vulkan driver extension (`VK_CHROMA_prism`)**: https://github.com/Project-ChromaOS/Mesa-Chromaos
+- **Open-source neural weights (`PRSN v3/v4/v5` & `EnhNet v2` INT8)**: https://huggingface.co/mycode002/prism-neural-gi
+- **License**: GNU General Public License v3.0 (`GPL-3.0-or-later`)
+
+## Repository Layout
+
+| Path | Description |
+| --- | --- |
+| `include/vk_chroma_prism.h` | Public C header for the `VK_CHROMA_prism` Vulkan device extension |
+| `prismd/` | Async Unix-socket daemon (`prismd`) + 4-thread Hexagon V79 HVX 128B CDSP skeleton (`libprism_npu_skel.so`): optical flow (`cmd=2`), enhancer (`cmd=3`), and `PRISM-NPU-EnhNet v2` INT8 (`cmd=4`, `prism_npu_weights.h`) |
+| `npu_probe/` | Minimal FastRPC / Hexagon V79 HVX bring-up probe |
+| `tests/prism_smoke.c` | Standalone `VK_CHROMA_prism` Vulkan smoke test |
+
+## Building `prismd` (requires Hexagon SDK 6.7 / FastRPC)
+
+```bash
+PRISM_TARGET=user@device ./prismd/build_and_test_prismd.sh
+```
+
+No proprietary vendor firmware, QNN binaries, or Android blobs are distributed in this repository.
