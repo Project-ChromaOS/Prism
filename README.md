@@ -3,7 +3,8 @@
 GPU + NPU hybrid temporal super-resolution, multi-frame generation, and neural global-illumination enhancement stack for Qualcomm Adreno 830 & Hexagon V79 CDSP (SM8750) on native ARM64 Linux.
 
 - **Vulkan driver extension (`VK_CHROMA_prism`)**: https://github.com/Project-ChromaOS/Mesa-Chromaos
-- **Open-source neural weights (`PRSN v3/v4/v5` & `EnhNet v2` INT8)**: https://huggingface.co/mycode002/prism-neural-gi
+- **Default neural weight (`PRISM K1 Flash`, `PRSN v5`, 401K FP16)**: https://huggingface.co/mycode002/prism-k1-flash
+- **Full weight archive (`PRSN v3/v4/v5` & `EnhNet v2` INT8)**: https://huggingface.co/mycode002/prism-neural-gi
 - **License**: GNU General Public License v3.0 (`GPL-3.0-or-later`)
 
 ## Repository Layout
