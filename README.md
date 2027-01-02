@@ -3,7 +3,7 @@
 GPU + NPU hybrid temporal super-resolution, multi-frame generation, and neural global-illumination enhancement stack for Qualcomm Adreno 830 & Hexagon V79 CDSP (SM8750) on native ARM64 Linux.
 
 - **Vulkan driver extension (`VK_CHROMA_prism`, ADVK + IR-Next / ChromaVK)**: https://github.com/Project-ChromaOS/Mesa-Chromaos
-- **Ultra-lightweight Gen-3 temporal SR (`PRISM K3.1-Nano`, `PRSN v9`, 72.8K FP16, `0.139 MB`, `9.81 GMACs` @ 1080p, 0-drift)**: https://huggingface.co/mycode002/Prism-K3.1-Nano
+- **Ultra-lightweight Gen-3 temporal SR (`PRISM K3.1-Nano Preview`, `PRSN v9`, 72.8K FP16, `0.139 MB`, `9.81 GMACs` @ 1080p, 0-drift)**: https://huggingface.co/mycode002/Prism-K3.1-Nano
 - **Gen-3 temporal SR (`PRISM K3-Flash`, `PRSN v9`, 151.6K FP16, `0.289 MB`, `19.33 GMACs` @ 1080p)**: https://huggingface.co/mycode002/Prism-K3-Flash
 - **Previous temporal neural SR (`Prism K2.5 Temporal-SR`, `PRSN v8`, 368K FP16, 12ch 2×2 HR-SubPixel History)**: https://huggingface.co/mycode002/Prism-K2.5-Temporal-SR
 - **Dual-Mode 2×/3×/4× neural MFG (`PRISM-FG K2`, `PRFG v1`, 231K FP16, 9L FlowHead + 11L SynthHead)**: https://huggingface.co/mycode002/Prism-FG-K2
